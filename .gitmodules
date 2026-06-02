@@ -1,0 +1,6 @@
+[submodule "lottery-frontend-challenge"]
+	path = lottery-frontend-challenge
+	url = https://github.com/LaLunaInSky/lottery-frontend-challenge
+[submodule "lottery-api-challenge"]
+	path = lottery-api-challenge
+	url = https://github.com/LaLunaInSky/lottery-api-challenge
